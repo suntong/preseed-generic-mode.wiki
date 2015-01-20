@@ -6,4 +6,4 @@ The preseed-generic-mode working with the `allout` outline mode:
 
 ![with-allout-mode.png](http://img.vim-cn.com/b9/9fc1d15d19ae43aedd2d1f48e1565df6994632.png)
 
-Note that the all except the top level "Ref" and secondary level "Keyboard selection" (which is under the top level "Localization") are exposed. All the rest of sections are folded. 
+Note that the all sections are folded except that only the top level "Ref" and secondary level "Keyboard selection" (which is under the top level "Localization") are exposed. 
