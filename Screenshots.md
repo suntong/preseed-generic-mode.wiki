@@ -4,6 +4,9 @@ The preseed-generic-mode screenshot:
 
 The preseed-generic-mode working with the `allout` outline mode:
 
-![with-allout-mode.png](http://img.vim-cn.com/b9/9fc1d15d19ae43aedd2d1f48e1565df6994632.png)
+![with-allout-mode.png](http://img.vim-cn.com/69/fafb7b741b7cc57aee34281696c9a0b457ad18.png)
 
-Note that the all sections are folded except that only the top level "Ref" and secondary level "Keyboard selection" (which is under the top level "Localization") are exposed. 
+The above is showing in the `allout` TOC mode. Note that 
+
+- All sections are folded except the "_Ref_" and "_Clock and time zone setup_" section. 
+- The "_Keyboard selection_" is at the secondary level which is under the top level "_Localization_". All such sub-levels are shown in the `allout` TOC mode, nesting as deep as possible.
